@@ -1,5 +1,7 @@
 = idc-catalog
 
+image:https://github.com/andreoss/icd-1x/actions/workflows/ci.yml/badge.svg[Build,link=https://github.com/andreoss/icd-1x/actions/workflows/ci.yml]
+
 REST services serving the IDC-10 and IDC-11 catalogs.
 
 == Stack
